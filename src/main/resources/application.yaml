@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: springboot-aws-s3
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+aws:
+  access-key: ${AWS-ACCESS-KEY}
+  secret-key: ${AWS-SECRET-KEY}
+  region: us-east-1
+  bucket-name: sam-bucket-2026
